@@ -1,1 +1,1 @@
-# world_cup_2026_stats
+# World Cup 2026 Stats
