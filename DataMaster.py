@@ -52,19 +52,31 @@ class DataMaster():
         return summary
     
     def analyze_goals(self) -> None: # plans: goals diff stat
-        fig, axes = plt.subplots(1, 2, figsize=(13,5))
+        fig, axes = plt.subplots(2, 2, figsize=(13, 20), layout='constrained')
 
         goals_counts = self.matches['total_goals'].value_counts().sort_index()
-        axes[0].bar(goals_counts.index, goals_counts.values, width=0.7)
-        axes[0].set_title('Goals per match')
-        axes[0].set_xlabel('Total goals in match')
-        axes[0].set_ylabel('Number of matches')
-        axes[0].set_xticks(range(0, goals_counts.index.max() + 1))
+        axes[0, 0].bar(goals_counts.index, goals_counts.values, width=0.7)
+        axes[0, 0].set_title('Goals per match')
+        axes[0, 0].set_xlabel('Total goals in match')
+        axes[0, 0].set_ylabel('Number of matches')
+        axes[0, 0].set_xticks(range(0, goals_counts.index.max() + 1))
 
         stage_goals = self.matches.groupby('stage', observed=True)['total_goals'].mean()
-        axes[1].bar(stage_goals.index.astype(str), stage_goals.values, width=0.6)
-        axes[1].set_title('Average goals per match by stage')
-        axes[1].set_ylabel('Avg. total goals')
+        axes[0, 1].bar(stage_goals.index.astype(str), stage_goals.values, width=0.6)
+        axes[0, 1].set_title('Average goals per match by stage')
+        axes[0, 1].set_ylabel('Avg. total goals')
+
+        goals_diff_count = self.matches['goal_diff'].value_counts().sort_index()
+        axes[1, 0].bar(goals_diff_count.index, goals_diff_count.values, width=0.7)
+        axes[1, 0].set_title('Goals difference per match')
+        axes[1, 0].set_xlabel('Goals diffrence in match')
+        axes[1, 0].set_ylabel('Number of matches')
+        axes[1, 0].set_xticks(range(0, goals_diff_count.index.max() + 1))
+
+        stage_goals_diff = self.matches.groupby('stage', observed=True)['goal_diff'].mean()
+        axes[1, 1].bar(stage_goals_diff.index.astype(str), stage_goals_diff.values, width=0.6)
+        axes[1, 1].set_title('Average goals difference per match by stage')
+        axes[1, 1].set_ylabel('Avg. goals difference')
 
         
         top_scoring = self.matches.sort_values('total_goals', ascending=False)[
@@ -181,8 +193,8 @@ class DataMaster():
 
         print(penalties)
 
-        pct = len(penalties) / len(self.matches) * 100
-        print(f"Percantage of penalty series: {pct:.1f}%")
+        pct = len(penalties) / len(self.matches[self.matches['stage'] != 'Group Stage']) * 100
+        print(f"Percantage of penalty series in play-off: {pct:.1f}%")
     
     def group_tables(self) -> dict:
         group_matches = self.matches[self.matches['stage'] == 'Group Stage']
