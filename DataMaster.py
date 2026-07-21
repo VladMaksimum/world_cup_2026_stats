@@ -84,7 +84,7 @@ class DataMaster():
         ].head(5).reset_index(drop=True)
 
         print(top_scoring)
-        plt.show()
+        plt.savefig("goals.png")
     
     def teams_form(self) -> pd.DataFrame:
         team_lookup = self.teams.set_index('team')['confederation'].to_dict()
@@ -133,7 +133,7 @@ class DataMaster():
         axes[1].set_xlabel('Goals differance')
         axes[1].invert_yaxis()
 
-        plt.show()
+        plt.savefig("confs.png")
         
         progress = self.progress()
         confed_progress = progress.groupby('confederation')['rounds_survived'].mean().sort_values(ascending=False)
@@ -151,6 +151,7 @@ class DataMaster():
         progress['rounds_survived'] = progress['eliminated_round'].map(stage_order).fillna(4)
 
         return progress
+    
     def analyze_hosts_debutants(self) -> None:
         host_teams = self.teams[self.teams['host_nation'] == 'Yes']['team'].to_list()
         debut_teams = self.teams[self.teams['world_cup_debut'] == 'Yes']['team'].to_list()
@@ -237,7 +238,7 @@ class DataMaster():
         ax.set_xlabel('Group')
         ax.set_ylabel('Points')
 
-        plt.show()
+        plt.savefig("groups.png")
     
 
     def analyze_knockout(self) -> None:
@@ -260,4 +261,4 @@ class DataMaster():
         ax.set_title('Teams Remaining by Confederations, per Stage')
         ax.set_ylabel('Number of teams')
         ax.set_xlabel('Confederation')
-        plt.show()        
+        plt.savefig("playoff")        

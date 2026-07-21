@@ -99,3 +99,7 @@ match_id,date,stage,group,team_1,team_2,score_1,score_2,winner,decided_by_penalt
 98,2026-07-10,Quarterfinal,,Spain,Belgium,2,1,Spain,No,
 99,2026-07-11,Quarterfinal,,Norway,England,1,2,England,No,
 100,2026-07-11,Quarterfinal,,Argentina,Switzerland,3,1,Argentina,No,
+101,2026-07-14,Semifinal,,France,Spain,0,2,Spain,No,
+102,2026-07-15,Semifinal,,England,Argentins,1,2,Argentina,No,
+103,2026-07-18,Third place,,England,France,6,4,England,No,
+104,2026-07-19,Final,,Spain,Argentina,1,0,Spain,No,

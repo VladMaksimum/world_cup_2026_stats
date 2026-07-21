@@ -1,25 +1,27 @@
 # World Cup 2026 Stats (until semifinal)
 
 ## Global metricrs
-| Metric           | Value                          |
-|:-----------------|:-------------------------------|
-| ⚽ Matches played | 100                            |
-| 🌍 Teams          | 48                             |
-| 🥅 Total goals    | 292                            |
-| 📊 Goals per match| 2.92                           |
-| 🤝 Draws          | 20                             |
-| 🎯 Penalty series | 4                              |
-| 📅 Date range     | 11 June – 11 July 2026         |
+| Metric            | Value                       |
+|:------------------|:----------------------------|
+| ⚽ Matches Played  | 104                         |
+| 🌍 Teams           | 48                          |
+| 🥅 Total Goals     | 308                         |
+| 📈 Goals per Match | 2.96                        |
+| 🤝 Draws           | 20                          |
+| 🎯 Penalty Series  | 4                           |
+| 📅 Date Range      | Jun 11 – Jul 19, 2026       |
+
+Комментарий: можно отметить большое количество голов для современного футбольного турнира. Даже при 20 ничьих среднее количество голов в матчах близко к 3. На данный показатель безусловно повлияли разгромные победы, выбивающиеся из общего числа матчей. Однако общее ощущение обилия результативных матчей сосвпадает со статистикой
 
 ## Goals stats
 ### Top scoring matches
-| № | Date       | Stage       | Team 1      | Score 1 | Score 2 | Team 2    | Total Goals |
-|:-:|:----------:|:-----------:|:-----------:|:-------:|:-------:|:---------:|:-----------:|
-| 1 | 2026-06-14 | Group Stage | Germany     | 7       | 1       | Curaçao   | 8           |
-| 2 | 2026-06-17 | Group Stage | England     | 4       | 2       | Croatia   | 6           |
-| 3 | 2026-06-14 | Group Stage | Sweden      | 5       | 1       | Tunisia   | 6           |
-| 4 | 2026-06-18 | Group Stage | Canada      | 6       | 0       | Qatar     | 6           |
-| 5 | 2026-06-20 | Group Stage | Netherlands | 5       | 1       | Sweden    | 6           |
+| Date       | Stage        | Team 1      | Score 1 | Score 2 | Team 2    | Total Goals |
+|:----------:|:------------:|:-----------:|:-------:|:-------:|:---------:|:-----------:|
+| 2026-07-18 | Third Place  | England     | 6       | 4       | France    | 10          |
+| 2026-06-14 | Group Stage  | Germany     | 7       | 1       | Curaçao   | 8           |
+| 2026-06-14 | Group Stage  | Sweden      | 5       | 1       | Tunisia   | 6           |
+| 2026-06-18 | Group Stage  | Canada      | 6       | 0       | Qatar     | 6           |
+| 2026-06-20 | Group Stage  | Netherlands | 5       | 1       | Sweden    | 6           |
 
 ![Goals stats](goals.png)
 
@@ -31,14 +33,14 @@
 Интересно, что несмотря на увеличивающийся с каждой стадией средний класс оставшихся команд, среднее количество голов и разница мячей в матчах постоянно растет, причем пропрционально друг другу
 
 ## Confederations stats
-| Confederation | Matches | Wins | Draws | Losses | ⚽ GF | 🥅 GA | Win Rate % | ± GD |
-|:-------------:|:-------:|:----:|:-----:|:------:|:----:|:----:|:----------:|:----:|
-| 🌍 UEFA       | 74      | 39   | 15    | 20     | 137  | 95   | 52.7       | +42  |
-| 🌎 CONMEBOL   | 28      | 14   | 8     | 6      | 40   | 25   | 50.0       | +15  |
-| 🌎 CONCACAF   | 24      | 9    | 2     | 13     | 33   | 38   | 37.5       | -5   |
-| 🌍 CAF        | 42      | 11   | 12    | 19     | 53   | 64   | 26.2       | -11  |
-| 🌏 AFC        | 29      | 3    | 10    | 16     | 25   | 60   | 10.3       | -35  |
-| 🌏 OFC        | 3       | 0    | 1     | 2      | 4    | 10   | 0.0        | -6   |
+| Confederation | Pld | W  | D  | L  | GF  | GA  | Win % | ± GD |
+|:-------------:|:---:|:--:|:--:|:--:|:---:|:---:|:-----:|:----:|
+| 🌍 UEFA       | 80  | 42 | 15 | 23 | 151 | 109 | 52.5  | +42  |
+| 🌎 CONMEBOL   | 29  | 14 | 8  | 7  | 40  | 26  | 48.3  | +14  |
+| 🌎 CONCACAF   | 24  | 9  | 2  | 13 | 33  | 38  | 37.5  | -5   |
+| 🌍 CAF        | 42  | 11 | 12 | 19 | 53  | 64  | 26.2  | -11  |
+| 🌏 AFC        | 29  | 3  | 10 | 16 | 25  | 60  | 10.3  | -35  |
+| 🌏 OFC        | 3   | 0  | 1  | 2  | 4   | 10  | 0.0   | -6   |
 
 ![Confederations stats](confs.png)
 
@@ -84,7 +86,7 @@
 | 2026-07-03 | Round of 32 | Egypt       | 1       | 1       | Australia   | Egypt won 4-2 on penalties     |
 | 2026-07-07 | Round of 16 | Switzerland | 0       | 0       | Colombia    | Switzerland won 4-3 on penalties |
 
-**Percentage of penalty seriesin play-off:** 14,3%
+**Percentage of penalty seriesin play-off:** 12.5%
 Серии пенальти были не частым зрелищем на ЧМ 2026 и встречались лишь на ранних стадиях плей-офф
 
 ## Grop stage
@@ -93,16 +95,18 @@
 
 ## Knockout stage
 
-## 🌍 Teams per Confederation by Round
+## 🌍 Confederation Progression Through Tournament
 
-| Confederation | Group Stage | Round of 32 | Round of 16 | Quarterfinal | Semifinal | Final |
-|:-------------:|:-----------:|:-----------:|:-----------:|:------------:|:---------:|:-----:|
-| AFC           | 9           | 2           | 0           | 0            | 0         | 0     |
-| CAF           | 10          | 8           | 2           | 1            | 0         | 0     |
-| CONCACAF      | 6           | 3           | 3           | 0            | 0         | 0     |
-| CONMEBOL      | 6           | 5           | 4           | 1            | 0         | 0     |
-| UEFA          | 16          | 13          | 7           | 6            | 0         | 0     |
+| Confederation | Group Stage | R32 | R16 | QF | SF | 🏆 Final |
+|:-------------:|:-----------:|:---:|:---:|:--:|:--:|:--------:|
+| 🌍 UEFA       | 16          | 13  | 7   | 6  | 3  | 1        |
+| 🌎 CONMEBOL   | 6           | 5   | 4   | 1  | 1  | 1        |
+| 🌍 CAF        | 10          | 8   | 2   | 1  | 0  | 0        |
+| 🌎 CONCACAF   | 6           | 3   | 3   | 0  | 0  | 0        |
+| 🌏 AFC        | 9           | 2   | 0   | 0  | 0  | 0        |
+
+🏁 Final: **UEFA 🆚 CONMEBOL**
 
 ![Knockout stage](playoff.png)
 
-У Азии больше всего не вышедших из группы команд (7) и ни одной сборной в 1/8. Хуже всех 1/16 провели африканцы и европейцы (6 вылетевших). При этом все представители Северной Америки прошли стадию 1/16, но не преодолели 1/8. Лишь одна потеря у европейцев и сразу 3 у южноамериканцев в 1/8
+Больше всего команд было потеряно Азией на групповом этапе. Только Южная Америка смогла пройти хотя бы одну стадию (1/16) без потерь
