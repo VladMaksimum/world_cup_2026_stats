@@ -1,4 +1,4 @@
-# World Cup 2026 Stats (until semifinal)
+# World Cup 2026 Stats
 
 ## Global metricrs
 | Metric            | Value                       |
